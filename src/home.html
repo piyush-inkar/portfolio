@@ -1,53 +1,135 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="../.idea/style/home.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="home.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lavishly+Yours&family=Pacifico&display=swap" rel="stylesheet">
 </head>
 <body>
-<nav class="navbox">
-    <div class="logo"><a href="home.html"> Piyush Inkar</a></div>
-    <ul class="menu">
-        <li><a href="about.html">About Me</a></li>
-        <li><a href="education.html">Education</a></li>
-        <li><a href="certificate.html">Certifications</a></li>
-        <li><a href="skills.html">Skills</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
+<header>
+    <a href="home.html" class="logo">Piyush</a>
+<nav>
+    <a href="#" class="active">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#Education">Education</a>
+    <a href="#Certifications">Certification</a>
+    <a href="#Skills">Skills</a>
+    <a href="#Projects">Project</a>
+    <a href="#Contact">Contact Me</a>
 </nav>
-    <section class="hero">
-
-        <div class="left">
-            <img src="portfolioImg3.jpeg" alt="Profile Image">
+</header>
+    <section class="home">
+        <div class="home-img">
+            <img src="IMG1.jpeg" alt="Profile Image">
         </div>
+        <div class="home-content">
+            <h1>Hi, It's <br><span>Piyush Inkar</span></h1>
+            <h3 class="typing-text">I'm a <span></span></h3>
+            <p>Aspiring Software Developer with a background in Science.</p>
+         <div class="social-icons">
+             <a href="https://www.linkedin.com/in/piyush-inkar-14145a278"><i class="fa-brands fa-linkedin"></i></a>
+             <a href="https://github.com/piyush-inkar"><i class="fa-brands fa-github"></i></a>
+             <a href="https://www.instagram.com/pxyuuuushh.13"><i class="fa-brands fa-instagram"></i></a>
 
-        <div class="right">
-            <h1>My<br>Portfolio</h1>
-            <p>Aspiring software developer with a background in Science</p>
-
-                   <a href="about.html">
-               <button id="Exbtn" >Explore Now</button>
-                   </a>
+         </div>
+        <a href="#" class="btn">Hire Me</a>
         </div>
-
     </section>
 
-    <section class="about">
-        <h2>About Me</h2>
-        <div class="parabox">
-            <p>Below is a clear, no-confusion, day-by-day study plan designed to take you from
-                Core Java + HTML/CSS → Job-applicable Java Developer in 90 days.
+    <section id="about">
+        <h2>About Me!</h2>
+        <p> </p>
+    </section>
 
-                This plan assumes 3-4 hours/day. If you do more, you’ll just finish faster.</p>
+    <section id="Education">
+        <h2>My Educational Background</h2>
+        <p> </p>
+    </section>
+
+    <section id="Certifications">
+        <h2>Certifications </h2>
+        <p> </p>
+    </section>
+
+    <section id="Skills">
+        <h2>My Skills</h2>
+        <p> </p>
+    </section>
+
+    <section id="Projects">
+        <h2>My projects</h2>
+        <p> </p>
+    </section>
+
+<div class="contact-heading">
+    <h1>GET IN TOUCH.</h1>
+    <p>Let's connect! I am always open to discussing new projects and opportunities.</p>
+</div>
+    <section id="Contact">
+
+        <div class="contact-layout">
+
+            <!-- LEFT 35% -->
+            <div class="contact-info">
+                <div class="info-card">
+                    <h3>Email Me</h3>
+                    <p>piyushinkar@gmail.com</p>
+                </div>
+                <div class="info-card">
+                    <h3>Connect on Call</h3>
+                    <p>+91 9594672908</p>
+
+                </div>
+                <div class="info-card">
+                    <h3>Location</h3>
+                    <p>Mumbai, Maharashtra, India</p>
+                </div>
+            </div>
+
+            <div class="contact-form-box">
+
+                <h2>Send Message</h2>
+
+                <form id="contactform">
+
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>Your Name</label>
+                            <input type="text" id="name" placeholder="Piyush Inkar">
+                            <small id="nameError" class="error" ></small><br>
+                        </div>
+                        <div class="input-group">
+                            <label>Your Email</label>
+                            <input type="email" id="email" placeholder="piyush@example.com">
+                            <small id="emailError" class="error"></small><br>
+                        </div>
+                    </div>
+                    <label>Subject</label>
+                    <input type="text" id="subject" placeholder="Project Idea / Project Inquiry">
+                    <small id="subjectError" class="error"></small><br>
+
+                    <label>Message</label>
+                    <textarea rows="10" id="message"  placeholder="Tell me about the Subject..."></textarea>
+                    <small  id="messageError" class="error"></small><br>
+
+                    <button type="submit">Submit Message</button>
+
+                </form>
+
+                <p id="successMessage"></p>
+
+            </div>
+        </div>
         </div>
     </section>
 
     <footer>
-        @2026 Piyush Inkar. All rights reserved.
+        ©2026 Piyush Inkar. All rights reserved.
     </footer>
 
 <script src="behavior.js"></script>
